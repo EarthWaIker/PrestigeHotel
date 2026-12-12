@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#241c14"/>
+  <rect width="400" height="120" fill="#3d2b1f"/>
+  <text x="200" y="165" font-family="Montserrat, sans-serif" font-size="18" font-weight="600" fill="#e0d8c8" text-anchor="middle">4-местный номер</text>
+  <text x="200" y="190" font-family="Open Sans, sans-serif" font-size="13" fill="#d4a373" text-anchor="middle">Количество: 4 номера</text>
+  <circle cx="75" cy="100" r="18" fill="#8b5a2b" opacity="0.6"/>
+  <circle cx="175" cy="100" r="18" fill="#8b5a2b" opacity="0.6"/>
+  <circle cx="225" cy="100" r="18" fill="#8b5a2b" opacity="0.6"/>
+  <circle cx="325" cy="100" r="18" fill="#8b5a2b" opacity="0.6"/>
+  <path d="M55 115 L95 115 L95 135 L55 135 Z" fill="#d4a373"/>
+  <path d="M155 115 L195 115 L195 135 L155 135 Z" fill="#d4a373"/>
+  <path d="M205 115 L245 115 L245 135 L205 135 Z" fill="#d4a373"/>
+  <path d="M305 115 L345 115 L345 135 L305 135 Z" fill="#d4a373"/>
+</svg>

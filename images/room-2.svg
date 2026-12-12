@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+  <rect width="400" height="250" fill="#241c14"/>
+  <rect width="400" height="120" fill="#3d2b1f"/>
+  <text x="200" y="165" font-family="Montserrat, sans-serif" font-size="18" font-weight="600" fill="#e0d8c8" text-anchor="middle">2-местный номер</text>
+  <text x="200" y="190" font-family="Open Sans, sans-serif" font-size="13" fill="#d4a373" text-anchor="middle">Количество: 2 номера</text>
+  <circle cx="110" cy="100" r="22" fill="#8b5a2b" opacity="0.6"/>
+  <circle cx="290" cy="100" r="22" fill="#8b5a2b" opacity="0.6"/>
+  <path d="M90 115 L130 115 L130 135 L90 135 Z" fill="#d4a373"/>
+  <path d="M270 115 L310 115 L310 135 L270 135 Z" fill="#d4a373"/>
+</svg>
